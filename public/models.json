@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "title": "ChatGPT",
+    "description": "Versatile AI assistant for writing, research, coding, and creative tasks.\nMultimodal support with voice, image, and file analysis.",
+    "price": 20,
+    "image": "https://thumbs.dreamstime.com/b/icons-sample-psost-setting-414595350.jpg",
+    "status": "popular"
+  },
+  {
+    "id": 2,
+    "title": "Claude",
+    "description": "Powerful AI for deep reasoning, long-form writing, and complex analysis.\nExcellent at coding, document handling, and instruction following.",
+    "price": 20,
+    "image": "https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/claude-ai-icon.png",
+    "status": "popular"
+  },
+  {
+    "id": 3,
+    "title": "Google Gemini",
+    "description": "Multimodal AI integrated with Google services for research and productivity.\nStrong in image/video generation and real-time information.",
+    "price": 20,
+    "image": "https://static.vecteezy.com/system/resources/previews/055/687/065/non_2x/gemini-google-icon-symbol-logo-free-png.png",
+    "status": "popular"
+  },
+  {
+    "id": 4,
+    "title": "Midjourney",
+    "description": "Leading AI art generator known for high-quality, artistic images.\nCreate stunning visuals from text prompts via Discord or web.",
+    "price": 10,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtP4Gwp2lzS0ww9kwS_yr6T5Gtx6QO3am_Rw&s",
+    "status": "favourite"
+  },
+  {
+    "id": 5,
+    "title": "GitHub Copilot",
+    "description": "AI pair programmer that suggests code in real-time.\nSupports multiple IDEs and boosts developer productivity.",
+    "price": 10,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVLYI2oo4_OYhLzYaCqx3qI-lbZoSKlhQorw&s",
+    "status": "popular"
+  },
+  {
+    "id": 6,
+    "title": "Perplexity AI",
+    "description": "AI-powered search engine with real-time web access and citations.\nDelivers accurate, sourced answers for research and fact-checking.",
+    "price": 20,
+    "image": "https://static.vecteezy.com/system/resources/thumbnails/067/941/679/small_2x/perplexity-ai-logo-rounded-hd-free-png.png",
+    "status": "favourite"
+  },
+  {
+    "id": 7,
+    "title": "Cursor",
+    "description": "AI-first code editor for building and editing entire projects.\nAgentic workflows and full codebase understanding.",
+    "price": 20,
+    "image": "https://cursor.com/favicon.ico",
+    "status": "mostwanted"
+  },
+  {
+    "id": 8,
+    "title": "Grok",
+    "description": "Helpful and maximally truthful AI built by xAI.\nStrong reasoning with real-time knowledge and fun personality.",
+    "price": 0,
+    "image": "https://static.vecteezy.com/system/resources/previews/059/519/659/non_2x/3d-grok-app-logo-transparent-background-free-png.png",
+    "status": "favourite"
+  },
+  {
+    "id": 9,
+    "title": "Notion AI",
+    "description": "AI assistant built into Notion for writing, summarizing, and organizing.\nEnhances workspace productivity with smart suggestions.",
+    "price": 10,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUeKhHz2MYQO8o8FYbOsGa30uEb_Zh_RmsfA&s",
+    "status": "popular"
+  },
+  {
+    "id": 10,
+    "title": "Jasper",
+    "description": "AI writing platform for marketing content and branded copy.\nHelps create consistent, high-quality content at scale.",
+    "price": 39,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiKciPXgxlQBD2ykLw6ELSfXrMIgOjjW_XPQ&s",
+    "status": "mostwanted"
+  }
+]
